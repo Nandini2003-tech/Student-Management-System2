@@ -27,6 +27,7 @@ This is a Student Management System project developed using PHP, MySQL and Boots
 ## Demo Login
 
 Email: admin@gmail.com
+
 Password: admin@123
 
 ## Database
@@ -41,4 +42,5 @@ Import the `student_ms.sql` file into phpMyAdmin and update the database configu
 4. Open the project in your browser using localhost.
 
 ## Author
+
 Nandini 
