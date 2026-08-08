@@ -1,0 +1,47 @@
+.dashboard-card {
+  transition: 0.3s;
+}
+.dashboard-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+body {
+  background-color: #f8f9fa;
+  padding-top: 58px;
+  font-family: "poppins", sans-serif;
+}
+.form-control:focus,
+.form-select:focus {
+  box-shadow: none;
+  border-color: #198754;
+}
+.light-green {
+  background-color: #eef3f0;
+}
+.light-yellow {
+  background-color: #fcf8e3;
+}
+.form-check-input {
+  border: 1px solid #6c757d;
+}
+#message {
+  scroll-margin-top: 70px;
+}
+.form-label {
+  font-size: 16px;
+  font-weight: 540;
+}
+
+.navbar-nav .nav-link {
+  transition: 0.5s ease;
+}
+.navbar-nav .nav-link:hover {
+  color: cyan !important;
+}
+.logout .nav-link {
+  transition: 0.5s ease;
+}
+.logout .nav-link:hover {
+  background-color: rgb(240, 236, 236) !important;
+  color: gray !important;
+}
